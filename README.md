@@ -65,7 +65,7 @@ A desktop suite for Vietnamese road and junction design. It takes an engineer fr
 
 | Domain | What I architected / built |
 |---|---|
-| 🏦 **Digital Banking System** · HD Bank | Implemented a digital core banking platform on Vault Core and transformed legacy data onto the new core: product logic as smart contracts for deposits and lending, plus tooling for balance simulation and back-office account management. **4/4 products delivered; batch jobs 50% faster.** |
+| 🏦 **Digital Banking System** · HD Bank | Implemented a digital core banking platform on Vault Core and transformed legacy data onto the new core: product logic as smart contracts for deposits and lending, plus tooling for balance simulation and back-office account management. |
 | 💼 **Wealth Management** · Australia, UK | Microservices + micro-frontend platform on Spring Boot, React, Kubernetes. Delivered ~40% of core processes; test coverage raised to 80%. |
 | 🛡️ **DevSecOps platform** · Malaysia | CI/CD with automated SAST/DAST and IaC scanning on Azure DevOps. |
 | 🗂️ **Information Management System** | End-to-end architecture: data flow, Oracle schema, Node.js APIs, React UI. |
