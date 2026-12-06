@@ -61,16 +61,14 @@ A desktop suite for Vietnamese road and junction design. It takes an engineer fr
 
 ---
 
-## 🏛️ Large-scale Project
+## 🏛️ Large-scale Projects
 
-### 🏦 Digital Banking System · HD Bank
-
-Migration to a new base core (**Vault Core**): deposit and lending smart contracts, balance simulation tools, and back-office account apps.
-
-- ✅ **4/4 products delivered**
-- ⚡ **Batch jobs 50% faster**
-
-`Vault Core` `Python` `Kafka` `Java` `TypeScript`
+| Domain | What I architected / built |
+|---|---|
+| 🏦 **Digital Banking System** · HD Bank | Migration to a new base core (Vault Core): deposit and lending smart contracts, balance simulation tools, back-office account apps. **4/4 products delivered; batch jobs 50% faster.** |
+| 💼 **Wealth Management** · Australia, UK | Microservices + micro-frontend platform on Spring Boot, React, Kubernetes. Delivered ~40% of core processes; test coverage raised to 80%. |
+| 🛡️ **DevSecOps platform** · Malaysia | CI/CD with automated SAST/DAST and IaC scanning on Azure DevOps. |
+| 🗂️ **Information Management System** | End-to-end architecture: data flow, Oracle schema, Node.js APIs, React UI. |
 
 ---
 
