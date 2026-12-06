@@ -1,0 +1,159 @@
+<svg viewBox="0 0 200 200" width="200" height="200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="rv" x1="100" y1="0" x2="100" y2="200" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="oklch(52% 0.19 268)"/>
+      <stop offset="100%" stop-color="oklch(42% 0.2 280)"/>
+    </linearGradient>
+    <linearGradient id="rh" x1="0" y1="100" x2="200" y2="100" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="oklch(42% 0.2 280)"/>
+      <stop offset="100%" stop-color="oklch(52% 0.19 268)"/>
+    </linearGradient>
+    <linearGradient id="nex" x1="72" y1="72" x2="128" y2="128" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="oklch(62% 0.16 170)"/>
+      <stop offset="100%" stop-color="oklch(48% 0.19 268)"/>
+    </linearGradient>
+    <!-- Pavement surface -->
+    <linearGradient id="pave-v" x1="100" y1="0" x2="100" y2="200" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="oklch(38% 0.12 268)"/>
+      <stop offset="100%" stop-color="oklch(32% 0.14 275)"/>
+    </linearGradient>
+    <linearGradient id="pave-h" x1="0" y1="100" x2="200" y2="100" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="oklch(32% 0.14 275)"/>
+      <stop offset="100%" stop-color="oklch(38% 0.12 268)"/>
+    </linearGradient>
+  </defs>
+
+  <!-- ── Road shoulders (outer, lighter) ── -->
+  <rect x="72" y="4" width="56" height="192" rx="14" fill="url(#rv)"/>
+  <rect x="4" y="72" width="192" height="56" rx="14" fill="url(#rh)"/>
+
+  <!-- ── Pavement (inner, darker) ── -->
+  <rect x="78" y="8" width="44" height="184" rx="10" fill="url(#pave-v)"/>
+  <rect x="8" y="78" width="184" height="44" rx="10" fill="url(#pave-h)"/>
+  <!-- Center intersection box -->
+  <rect x="78" y="78" width="44" height="44" rx="2" fill="oklch(35% 0.13 270)"/>
+
+  <!-- ── Lane markings — dashed center lines ── -->
+  <!-- Vertical center line -->
+  <line x1="100" y1="12" x2="100" y2="74" stroke="oklch(80% 0.06 80)" stroke-width="1.8" stroke-dasharray="8 6" stroke-linecap="round"/>
+  <line x1="100" y1="126" x2="100" y2="188" stroke="oklch(80% 0.06 80)" stroke-width="1.8" stroke-dasharray="8 6" stroke-linecap="round"/>
+  <!-- Horizontal center line -->
+  <line x1="12" y1="100" x2="74" y2="100" stroke="oklch(80% 0.06 80)" stroke-width="1.8" stroke-dasharray="8 6" stroke-linecap="round"/>
+  <line x1="126" y1="100" x2="188" y2="100" stroke="oklch(80% 0.06 80)" stroke-width="1.8" stroke-dasharray="8 6" stroke-linecap="round"/>
+
+  <!-- ── Edge lines (solid white) ── -->
+  <!-- Vertical edges -->
+  <line x1="80" y1="10" x2="80" y2="76" stroke="oklch(90% 0.02 268)" stroke-width="1" opacity="0.5"/>
+  <line x1="120" y1="10" x2="120" y2="76" stroke="oklch(90% 0.02 268)" stroke-width="1" opacity="0.5"/>
+  <line x1="80" y1="124" x2="80" y2="190" stroke="oklch(90% 0.02 268)" stroke-width="1" opacity="0.5"/>
+  <line x1="120" y1="124" x2="120" y2="190" stroke="oklch(90% 0.02 268)" stroke-width="1" opacity="0.5"/>
+  <!-- Horizontal edges -->
+  <line x1="10" y1="80" x2="76" y2="80" stroke="oklch(90% 0.02 268)" stroke-width="1" opacity="0.5"/>
+  <line x1="10" y1="120" x2="76" y2="120" stroke="oklch(90% 0.02 268)" stroke-width="1" opacity="0.5"/>
+  <line x1="124" y1="80" x2="190" y2="80" stroke="oklch(90% 0.02 268)" stroke-width="1" opacity="0.5"/>
+  <line x1="124" y1="120" x2="190" y2="120" stroke="oklch(90% 0.02 268)" stroke-width="1" opacity="0.5"/>
+
+  <!-- ── Kerb fillets (rounded corners at intersection) ── -->
+  <path d="M 78,78 Q 78,68 68,68" stroke="oklch(60% 0.1 268)" stroke-width="2" fill="none" opacity="0.4"/>
+  <path d="M 122,78 Q 122,68 132,68" stroke="oklch(60% 0.1 268)" stroke-width="2" fill="none" opacity="0.4"/>
+  <path d="M 78,122 Q 78,132 68,132" stroke="oklch(60% 0.1 268)" stroke-width="2" fill="none" opacity="0.4"/>
+  <path d="M 122,122 Q 122,132 132,132" stroke="oklch(60% 0.1 268)" stroke-width="2" fill="none" opacity="0.4"/>
+
+  <!-- ── Vehicles (tiny rectangles with windshield) ── -->
+  <!-- Right-hand traffic: left lane (x=87) = southbound, right lane (x=105) = northbound -->
+  <!-- Car going SOUTH, left lane, north arm (windshield at bottom = front facing down) -->
+  <g transform="translate(87, 38)">
+    <rect x="0" y="0" width="8" height="14" rx="2.5" fill="oklch(85% 0.04 268)"/>
+    <rect x="1" y="8.5" width="6" height="4" rx="1.5" fill="oklch(70% 0.08 200)" opacity="0.7"/>
+  </g>
+  <!-- Car going NORTH, right lane, north arm (windshield at top = front facing up) -->
+  <g transform="translate(105, 55)">
+    <rect x="0" y="0" width="8" height="14" rx="2.5" fill="oklch(62% 0.16 25)"/>
+    <rect x="1" y="1.5" width="6" height="4" rx="1.5" fill="oklch(50% 0.1 200)" opacity="0.7"/>
+  </g>
+
+  <!-- Car going NORTH, right lane, south arm (windshield at top = front facing up) -->
+  <g transform="translate(105, 145)">
+    <rect x="0" y="0" width="8" height="14" rx="2.5" fill="oklch(72% 0.14 170)"/>
+    <rect x="1" y="1.5" width="6" height="4" rx="1.5" fill="oklch(55% 0.1 200)" opacity="0.7"/>
+  </g>
+  <!-- Car going SOUTH, left lane, south arm (windshield at bottom) -->
+  <g transform="translate(87, 155)">
+    <rect x="0" y="0" width="8" height="14" rx="2.5" fill="oklch(75% 0.1 80)"/>
+    <rect x="1" y="8.5" width="6" height="4" rx="1.5" fill="oklch(60% 0.08 200)" opacity="0.7"/>
+  </g>
+
+  <!-- Car going west (top lane of horizontal road) -->
+  <g transform="translate(28, 87)">
+    <rect x="0" y="0" width="14" height="8" rx="2.5" fill="oklch(75% 0.1 80)"/>
+    <rect x="1.5" y="1" width="4" height="6" rx="1.5" fill="oklch(60% 0.08 200)" opacity="0.7"/>
+  </g>
+
+  <!-- Car going east (bottom lane) -->
+  <g transform="translate(50, 105)">
+    <rect x="0" y="0" width="14" height="8" rx="2.5" fill="oklch(85% 0.04 268)"/>
+    <rect x="8.5" y="1" width="4" height="6" rx="1.5" fill="oklch(65% 0.08 200)" opacity="0.7"/>
+  </g>
+
+  <!-- Car going east, right arm -->
+  <g transform="translate(148, 105)">
+    <rect x="0" y="0" width="14" height="8" rx="2.5" fill="oklch(55% 0.16 152)"/>
+    <rect x="8.5" y="1" width="4" height="6" rx="1.5" fill="oklch(45% 0.1 200)" opacity="0.7"/>
+  </g>
+
+  <!-- Car going west, right arm -->
+  <g transform="translate(138, 87)">
+    <rect x="0" y="0" width="14" height="8" rx="2.5" fill="oklch(62% 0.16 25)"/>
+    <rect x="1.5" y="1" width="4" height="6" rx="1.5" fill="oklch(50% 0.1 200)" opacity="0.7"/>
+  </g>
+
+  <!-- ── LOS Ring (A–F) at center ── -->
+  <!-- Outer ring background -->
+  <circle cx="100" cy="100" r="28" fill="oklch(30% 0.1 268)"/>
+  <!-- LOS segments — each ~60° arc, outer radius 28, inner radius 20 -->
+  <!-- A (green) — 210° to 270° -->
+  <path d="M 75.8 114 A 28 28 0 0 1 75.8 86 L 82.7 90 A 20 20 0 0 0 82.7 110 Z" fill="#2ECC71"/>
+  <!-- B (green-dark) — 270° to 330° -->
+  <path d="M 75.8 86 A 28 28 0 0 1 100 72 L 100 80 A 20 20 0 0 0 82.7 90 Z" fill="#27AE60"/>
+  <!-- C (yellow) — 330° to 30° -->
+  <path d="M 100 72 A 28 28 0 0 1 124.2 86 L 117.3 90 A 20 20 0 0 0 100 80 Z" fill="#F1C40F"/>
+  <!-- D (orange) — 30° to 90° -->
+  <path d="M 124.2 86 A 28 28 0 0 1 124.2 114 L 117.3 110 A 20 20 0 0 0 117.3 90 Z" fill="#E67E22"/>
+  <!-- E (red) — 90° to 150° -->
+  <path d="M 124.2 114 A 28 28 0 0 1 100 128 L 100 120 A 20 20 0 0 0 117.3 110 Z" fill="#E74C3C"/>
+  <!-- F (dark red) — 150° to 210° -->
+  <path d="M 100 128 A 28 28 0 0 1 75.8 114 L 82.7 110 A 20 20 0 0 0 100 120 Z" fill="#C0392B"/>
+  <!-- LOS labels — centered in each segment at radius 24 -->
+  <text x="76" y="102" font-family="Arial,sans-serif" font-size="6" font-weight="bold" fill="#fff" text-anchor="middle" dominant-baseline="central">A</text>
+  <text x="88" y="81" font-family="Arial,sans-serif" font-size="6" font-weight="bold" fill="#fff" text-anchor="middle" dominant-baseline="central">B</text>
+  <text x="112" y="81" font-family="Arial,sans-serif" font-size="6" font-weight="bold" fill="#fff" text-anchor="middle" dominant-baseline="central">C</text>
+  <text x="124" y="100" font-family="Arial,sans-serif" font-size="6" font-weight="bold" fill="#fff" text-anchor="middle" dominant-baseline="central">D</text>
+  <text x="112" y="121" font-family="Arial,sans-serif" font-size="6" font-weight="bold" fill="#fff" text-anchor="middle" dominant-baseline="central">E</text>
+  <text x="88" y="121" font-family="Arial,sans-serif" font-size="6" font-weight="bold" fill="#fff" text-anchor="middle" dominant-baseline="central">F</text>
+  <!-- Inner blue ring -->
+  <circle cx="100" cy="100" r="18" fill="#3498DB"/>
+  <circle cx="100" cy="100" r="18" fill="none" stroke="#2980B9" stroke-width="1.5"/>
+  <!-- Light blue inner -->
+  <circle cx="100" cy="100" r="13" fill="#85C1E9"/>
+  <!-- Green center dot -->
+  <circle cx="100" cy="100" r="8" fill="#2ECC71"/>
+  <circle cx="100" cy="100" r="8" fill="none" stroke="#27AE60" stroke-width="1"/>
+  <!-- Pointer: small triangle on light-blue ring, tip pointing radially outward toward C -->
+  <polygon points="109,85 104,88 108,91" fill="#2ECC71"/>
+
+  <!-- ── Cardinal endpoint nodes ── -->
+  <circle cx="100" cy="8" r="6" fill="oklch(55% 0.16 170)"/>
+  <circle cx="100" cy="192" r="6" fill="oklch(55% 0.16 170)"/>
+  <circle cx="8" cy="100" r="6" fill="oklch(48% 0.19 268)"/>
+  <circle cx="192" cy="100" r="6" fill="oklch(48% 0.19 268)"/>
+
+  <!-- ── Directional arrows on pavement (one per arm) ── -->
+  <!-- Arrow DOWN (north arm, left lane = southbound) -->
+  <polygon points="88,18 92,25 96,18" fill="oklch(80% 0.06 80)" opacity="0.6"/>
+  <!-- Arrow UP (south arm, right lane = northbound) -->
+  <polygon points="104,175 108,168 112,175" fill="oklch(80% 0.06 80)" opacity="0.6"/>
+  <!-- Arrow left (west arm, top lane) -->
+  <polygon points="25,88 18,92 25,96" fill="oklch(80% 0.06 80)" opacity="0.6"/>
+  <!-- Arrow right (east arm, bottom lane) -->
+  <polygon points="175,104 182,108 175,112" fill="oklch(80% 0.06 80)" opacity="0.6"/>
+</svg>
