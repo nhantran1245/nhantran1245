@@ -16,10 +16,6 @@ _I design systems end to end, then ship them as products and the tools that make
 
 ## 🚀 Featured Products
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
 ### <img src="assets/pia-logo.png" width="40" align="absmiddle" style="border-radius:10px"> [PIA Cowork](https://piacowork.com/)
 **Your team of AI assistants, on your desktop.**
 
@@ -37,8 +33,9 @@ A desktop app for running knowledge work with role-specific AI assistants. State
 
 [**Visit piacowork.com →**](https://piacowork.com/)
 
-</td>
-<td width="50%" valign="top">
+
+---
+
 
 ### <img src="assets/trafficnex-logo.svg" width="40" align="absmiddle"> [TrafficNex](https://trafficnex.com/)
 **One ecosystem for traffic analysis, from survey to simulation.**
@@ -47,8 +44,8 @@ A desktop suite for Vietnamese road and junction design. It takes an engineer fr
 
 **5 modules, one workflow**
 
-| | Module | What it does |
-|---|---|---|
+| Status | Module | What it does |
+|:---:|---|---|
 | ✅ | 🔢 **Nex Count** | Classify survey counts and total PCU/h. Export volume appendices. |
 | ✅ | 📐 **Nex Model** | Model roads and junctions, size lanes per **TCVN 13592:2022**, forecast traffic, export flow diagrams and charted reports. |
 | 🔜 | 🚦 **Nex Intersection & Signal** | Junction geometry, signal cycle optimization, phase diagrams. |
@@ -61,10 +58,6 @@ A desktop suite for Vietnamese road and junction design. It takes an engineer fr
 `Desktop app` `Domain engine` `Standards-driven` `Simulation` `Design system`
 
 [**Visit trafficnex.com →**](https://trafficnex.com/)
-
-</td>
-</tr>
-</table>
 
 ---
 
