@@ -61,21 +61,6 @@ A desktop suite for Vietnamese road and junction design. It takes an engineer fr
 
 ---
 
-## 🛠️ Smart Tooling
-
-Small, sharp tools that remove repeated work.
-
-| Project | What it does |
-|---|---|
-| 🤝 [**agent-orchestrator**](https://github.com/nhantran1245/my-agents-orchestrator) | Shared team knowledge base for coding agents (Claude Code, Codex, Antigravity). Agents query it over **MCP** instead of re-researching, so the team spends fewer tokens. Ships a `kb` CLI. |
-| ⏰ **schedule-job** *(private)* | Serverless daily automation: Vercel + GitHub Actions + Upstash Redis. |
-| 🎬 [**video-generator-platform**](https://github.com/nhantran1245/video-generator-platform) | Full-stack, microservices-based video generation platform. |
-| 🔐 [**my-vault-warden**](https://github.com/nhantran1245/my-vault-warden) | Self-hosted password vault. |
-| 📚 [**software-engineer-handbook**](https://github.com/nhantran1245/software-engineer-handbook) | Personal engineering knowledge base. |
-| 🎮 **game platform** *(private)* | Upload and play games together with friends. |
-
----
-
 ## 🏛️ Large-scale Projects
 
 | Domain | What I architected / built |
